@@ -358,3 +358,193 @@ MIT
   <sub>Built with ❤️ for the Claude ecosystem.</sub>
 </p>
 ```
+---
+
+## Variant 5 — Backend Service / API (Spring Boot, Flask, FastAPI, Express)
+
+Use when the repo is a headless service: REST endpoints, no UI, no live demo URL. Replaces *Screenshots* and *Live App* with an **Endpoints** table and a **Configuration** table.
+
+```markdown
+<p align="center">
+  <h1 align="center">⚙️ service-name</h1>
+  <p align="center">
+    <strong>One-sentence: what the service does and who calls it.</strong>
+  </p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Spring_Boot-2.x-6db33f?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot">
+    <img src="https://img.shields.io/badge/Java-8-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+    <img src="https://img.shields.io/github/last-commit/USER/REPO?style=for-the-badge&label=Last+Commit" alt="Last Commit">
+  </p>
+</p>
+
+---
+
+## ✨ What Is This?
+
+2–3 sentences: the problem, the data it owns or proxies, the clients that use it.
+
+## 🔌 Endpoints
+
+| Method | Path | Description |
+|---|---|---|
+| `GET` | `/api/thing` | What it returns |
+| `POST` | `/api/thing` | What it accepts |
+
+## 🧩 How It Works
+
+ASCII request-flow diagram: Client → Controller → Service → Repo → Datastore / upstream.
+
+## 🚀 Quick Start
+
+**Prerequisites:** JDK 8+ (or Python 3.x), build tool, any datastore it needs.
+
+```bash
+git clone https://github.com/USER/REPO.git && cd REPO
+./gradlew bootRun        # or: mvn spring-boot:run / python app.py
+```
+
+## ⚙️ Configuration
+
+| Property / Env var | What It Does | Default |
+|---|---|---|
+
+> 🔒 Never commit credentials — list the variable names only, supply values via env or an untracked file.
+
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+
+## 📄 License
+
+<p align="center"><sub>Built with ❤️ for [who uses it].</sub></p>
+```
+
+---
+
+## Variant 6 — Static Website / Landing Page
+
+Use for plain HTML/CSS/JS sites, portfolios, FAQ pages. No build step to document; lead with how to open it and where it is hosted.
+
+```markdown
+<p align="center">
+  <h1 align="center">🌐 Site Name</h1>
+  <p align="center"><strong>What the page is and who it is for.</strong></p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/HTML5-CSS3-e34f26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML/CSS">
+    <img src="https://img.shields.io/badge/Hosting-GitHub_Pages-222?style=for-the-badge&logo=github" alt="Pages">
+  </p>
+</p>
+
+## ✨ What Is This?
+## 📄 Pages
+
+| File | What it is |
+|---|---|
+| `index.html` | Main page |
+
+## 🚀 Run / Preview
+```bash
+python -m http.server 8000   # then open http://localhost:8000
+```
+
+## 🛠️ Tech Stack
+## 📄 License
+<p align="center"><sub>Built with ❤️ …</sub></p>
+```
+
+---
+
+## Variant 7 — Knowledge Base / Content / Study Material
+
+Use for repos that are mostly Markdown, PDFs, JSON or notes rather than code. Document the **layout** and **how it is consumed**, not install steps.
+
+```markdown
+<p align="center">
+  <h1 align="center">📚 Name</h1>
+  <p align="center"><strong>What knowledge lives here and what reads it.</strong></p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Content-Markdown-083fa1?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown">
+  </p>
+</p>
+
+## ✨ What Is This?
+## 🗂️ Layout
+
+| Folder / File | Contents |
+|---|---|
+
+## 🔁 How It's Used
+Which tool, extension or person consumes it, and how it is kept up to date.
+
+## 🔒 Privacy Notes
+Say whether it holds personal data and who may read it.
+
+## 📄 License
+<p align="center"><sub>Built with ❤️ …</sub></p>
+```
+
+---
+
+## Variant 8 — Infra / DevOps Demo (Kubernetes, Istio, Docker, Terraform)
+
+Use when the interesting part is the YAML/manifests, not the tiny app. Lead with **what the demo proves** and the **apply order**.
+
+```markdown
+<p align="center">
+  <h1 align="center">☸️ Demo Name</h1>
+  <p align="center"><strong>The behaviour this demo shows (e.g. circuit breaking, mTLS, retries).</strong></p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Kubernetes-manifests-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+    <img src="https://img.shields.io/badge/Istio-service_mesh-466bb0?style=for-the-badge&logo=istio&logoColor=white" alt="Istio">
+  </p>
+</p>
+
+## ✨ What Is This?
+## 🗂️ Manifests
+
+| Path | Purpose |
+|---|---|
+
+## 🧩 Architecture
+ASCII diagram: Gateway → VirtualService → DestinationRule → Service → Pods.
+
+## 🚀 Deploy
+```bash
+kubectl apply -f k8s/
+kubectl apply -f Istio/
+```
+
+## 🧪 Verify
+Commands that show the behaviour working (load test, curl, `kubectl get`).
+
+## 🧹 Cleanup
+## 📄 License
+<p align="center"><sub>Built with ❤️ …</sub></p>
+```
+
+---
+
+## Variant 9 — Workspace Archive / Placeholder
+
+Use for **dump repos** (many unrelated projects in one tree) and **empty or stub repos**. Be honest: say it is an archive, index the top-level folders, and warn about sensitive files. For empty repos, a one-paragraph stub is enough.
+
+```markdown
+# 🗄️ Name
+
+> Archive of [what]. Not a single runnable project.
+
+## What's Inside
+
+| Folder | What it is |
+|---|---|
+
+## ⚠️ Sensitive Files
+List the *kinds* of files that look like secrets (keys, certs, tokens, session files) and recommend rotating and removing them. Never print their contents.
+
+---
+
+# 🚧 Placeholder (empty repo)
+
+> Reserved for [intended purpose]. Nothing here yet.
+```
