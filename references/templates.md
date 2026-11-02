@@ -548,3 +548,110 @@ List the *kinds* of files that look like secrets (keys, certs, tokens, session f
 
 > Reserved for [intended purpose]. Nothing here yet.
 ```
+
+---
+
+## Variant 10 — Runbook / Install Notes (OpenShift, CP4D, Satellite, on-prem)
+
+Use when the repo is mostly `.txt`/`.docx`/YAML notes that record **how an install was done**, not an app. Lead with the target environment and versions, then the ordered steps and where each file fits.
+
+```markdown
+<p align="center">
+  <h1 align="center">📓 Runbook Name</h1>
+  <p align="center"><strong>What gets installed, on what, and the outcome.</strong></p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/OpenShift-4.x-ee0000?style=for-the-badge&logo=redhatopenshift&logoColor=white" alt="OpenShift">
+    <img src="https://img.shields.io/badge/Type-Runbook-6b7280?style=for-the-badge" alt="Runbook">
+  </p>
+</p>
+
+## ✨ What Is This?
+## 🧰 Versions & Prerequisites
+
+| Component | Version |
+|---|---|
+
+## 🗂️ Files
+
+| File | Purpose |
+|---|---|
+
+## 🚀 Steps (summary)
+1. Numbered, one line each — link to the detailed file for the full commands.
+
+## 🧹 Cleanup / Rollback
+## ⚠️ Sensitive Values
+Say which files hold entitlement keys, pull secrets, IPs or passwords. Never print them.
+## 📄 License
+<p align="center"><sub>Built with ❤️ …</sub></p>
+```
+
+---
+
+## Variant 11 — AI / Data Demo App (Streamlit, Flask + LLM, RAG, notebooks)
+
+Use for small GenAI or analytics demos. Lead with **what the user does in the UI** and **which model or data feeds it**; list the env vars the app needs.
+
+```markdown
+<p align="center">
+  <h1 align="center">🤖 Demo Name</h1>
+  <p align="center"><strong>What the user types or uploads and what comes back.</strong></p>
+  <p align="center">
+    <img src="https://img.shields.io/badge/Streamlit-app-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+    <img src="https://img.shields.io/badge/Model-watsonx.ai-0f62fe?style=for-the-badge" alt="Model">
+  </p>
+</p>
+
+## ✨ What Is This?
+## 🎯 Features
+
+| Feature | Description |
+|---|---|
+
+## 🧩 How It Works
+ASCII flow: Input → (retrieve / prompt) → model → output.
+
+## 🚀 Quick Start
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+## ⚙️ Environment Variables
+
+| Variable | Purpose |
+|---|---|
+
+> 🔒 Keys belong in env vars or a secrets manager, never in source.
+
+## 🛠️ Tech Stack
+## 📄 License
+<p align="center"><sub>Built with ❤️ …</sub></p>
+```
+
+---
+
+## Variant 12 — Sample-App Collection / Monorepo
+
+Use when one repo holds many small, independent apps or modules. The README is an **index**: one table row per app with a one-line purpose, then shared setup once.
+
+```markdown
+<p align="center">
+  <h1 align="center">🧰 Collection Name</h1>
+  <p align="center"><strong>What the apps have in common.</strong></p>
+</p>
+
+## ✨ What Is This?
+## 📦 Apps
+
+| App | What it shows |
+|---|---|
+| [`app-one/`](app-one) | One-line purpose |
+
+## 🚀 Shared Setup
+Steps common to every app (venv, config file, credentials) — then "see each app's own README".
+
+## 🔒 Credentials
+## 📄 License
+<p align="center"><sub>Built with ❤️ …</sub></p>
+```
